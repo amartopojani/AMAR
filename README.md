@@ -1,2 +1,2 @@
-# AMAR
+# QUIZ24
 QUIZ24
